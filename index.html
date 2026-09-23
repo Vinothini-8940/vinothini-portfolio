@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="google-site-verification" content="MZSoH7bwOTvm5vLsYNcOq1AsVmJtXUsxf3DpdTUyAuw" />
+  <meta name="description" content="Vinothini is a Full Stack Developer and BSc Computer Science student from Kumbakonam, Tamil Nadu, building responsive web applications with React, JavaScript, Python, Node.js, and databases." />
+  <meta name="author" content="Vinothini" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#050510" />
+  <title>Vinothini | Full Stack Developer Portfolio</title>
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Vinothini | Full Stack Developer Portfolio" />
+  <meta property="og:description" content="Portfolio of Vinothini, a Full Stack Developer and BSc Computer Science student from Kumbakonam, Tamil Nadu." />
+  <meta property="og:image" content="vinopic.jpeg" />
+  <meta property="og:locale" content="en_IN" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Vinothini | Full Stack Developer Portfolio" />
+  <meta name="twitter:description" content="Full Stack Developer portfolio featuring React, JavaScript, Python, Node.js, and web development projects." />
+  <meta name="twitter:image" content="vinopic.jpeg" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Person",
+          "name": "Vinothini",
+          "jobTitle": "Full Stack Developer",
+          "description": "Full Stack Developer and BSc Computer Science student from Kumbakonam, Tamil Nadu.",
+          "image": "vinopic.jpeg",
+          "email": "vino2006vinothini@gmail.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Kumbakonam",
+            "addressRegion": "Tamil Nadu",
+            "addressCountry": "IN"
+          },
+          "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "Government Arts College (Autonomous), Kumbakonam"
+          },
+          "knowsAbout": ["Full Stack Development", "React.js", "JavaScript", "Python", "Node.js", "MySQL", "MongoDB", "REST APIs"]
+        },
+        {
+          "@type": "WebSite",
+          "name": "Vinothini Portfolio",
+          "description": "The professional portfolio of Vinothini, a Full Stack Developer from Kumbakonam."
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Who is Vinothini?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Vinothini is a Full Stack Developer and BSc Computer Science student at Government Arts College (Autonomous), Kumbakonam."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What technologies does Vinothini work with?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Vinothini works with HTML5, CSS3, JavaScript, React.js, Bootstrap, Python, Node.js, PHP, MySQL, MongoDB, REST APIs, Git, and GitHub."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Where is Vinothini located?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Vinothini is based in Kumbakonam, Tamil Nadu, India, and is available for work and internship opportunities."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="particles" id="particles"></div>
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo"><span class="logo-bracket">&lt;</span>Vino<span class="logo-slash">/</span><span class="logo-bracket">&gt;</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#faq" class="nav-link">FAQ</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+  <main>
+  <section class="hero" id="home">
+    <div class="hero-glow hero-glow-1"></div>
+    <div class="hero-glow hero-glow-2"></div>
+    <div class="hero-glow hero-glow-3"></div>
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badge"><span class="badge-dot"></span>Available for Opportunities</div>
+        <h1 class="hero-name">Hi, I'm <span class="gradient-text">Vinothini</span></h1>
+        <div class="hero-tagline">
+          <span class="static-text">I'm a </span>
+          <span class="dynamic-text" id="dynamicText"></span>
+          <span class="cursor-blink">|</span>
+        </div>
+        <p class="hero-description">Passionate Full Stack Developer &amp; BSc Computer Science student at <strong>Kumbakonam Government Arts College (Autonomous)</strong>. Crafting beautiful, functional web experiences with modern technologies.</p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary" id="viewWorkBtn"><i class="fas fa-rocket"></i> View My Work</a>
+          <a href="#contact" class="btn btn-outline" id="contactBtn"><i class="fas fa-envelope"></i> Contact Me</a>
+        </div>
+        <div class="hero-socials">
+          <a href="mailto:vinothini@gmail.com" class="social-icon" id="emailIcon" title="Email"><i class="fas fa-envelope"></i></a>
+          <a href="#" class="social-icon" id="githubIcon" title="GitHub"><i class="fab fa-github"></i></a>
+          <a href="#" class="social-icon" id="linkedinIcon" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="social-icon" id="twitterIcon" title="Twitter"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+      <div class="hero-image-wrap">
+        <div class="hero-image-ring ring-1"></div>
+        <div class="hero-image-ring ring-2"></div>
+        <div class="hero-image-ring ring-3"></div>
+        <div class="hero-avatar"><img src="vinopic.jpeg" alt="Vinothini" id="heroAvatar" /></div>
+        <div class="floating-badge badge-html" id="badgeHtml"><i class="fab fa-html5"></i> HTML5</div>
+        <div class="floating-badge badge-python" id="badgePython"><i class="fab fa-python"></i> Python</div>
+        <div class="floating-badge badge-react" id="badgeReact"><i class="fab fa-react"></i> React</div>
+        <div class="floating-badge badge-node" id="badgeNode"><i class="fab fa-node-js"></i> Node.js</div>
+      </div>
+    </div>
+    <div class="scroll-indicator"><span>Scroll Down</span><div class="scroll-arrow"></div></div>
+  </section>
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Who Am I</span>
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+        <p class="section-subtitle">A little glimpse into my world</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-image-col">
+          <div class="about-img-wrapper">
+            <img src="vinopic.jpeg" alt="Vinothini" class="about-img" id="aboutImg" />
+            <div class="about-img-decoration"></div>
+          </div>
+          <div class="about-stats">
+            <div class="stat-card" id="statProjects"><span class="stat-number">10+</span><span class="stat-label">Projects</span></div>
+            <div class="stat-card" id="statTech"><span class="stat-number">8+</span><span class="stat-label">Technologies</span></div>
+            <div class="stat-card" id="statYear"><span class="stat-number">2025</span><span class="stat-label">Graduating</span></div>
+          </div>
+        </div>
+        <div class="about-text-col">
+          <h3 class="about-hello">Hello There! <span class="wave">&#128075;</span></h3>
+          <p class="about-para">I am <strong>Vinothini</strong>, daughter of <strong>Soundarrajan</strong>. I'm currently pursuing my <strong>BSc Computer Science</strong> at the prestigious <strong>Government Arts College (Autonomous), Kumbakonam</strong>, one of Tamil Nadu's finest institutions.</p>
+          <p class="about-para">My journey in technology is driven by a passion for building solutions that make a difference. I'm currently mastering <strong>Full Stack Web Development</strong> — from designing sleek, responsive front-ends to building robust back-end systems and APIs.</p>
+          <p class="about-para">When I'm not coding, you can find me exploring new tech trends, working on creative projects, or contributing to open-source communities. I believe in continuous learning and pushing boundaries.</p>
+          <div class="about-info-grid">
+            <div class="info-item"><i class="fas fa-user info-icon"></i><div><span class="info-label">Name</span><span class="info-value">Vinothini</span></div></div>
+            <div class="info-item"><i class="fas fa-graduation-cap info-icon"></i><div><span class="info-label">Degree</span><span class="info-value">BSc Computer Science</span></div></div>
+            <div class="info-item"><i class="fas fa-university info-icon"></i><div><span class="info-label">College</span><span class="info-value">Govt. Arts College, Kumbakonam</span></div></div>
+            <div class="info-item"><i class="fas fa-map-marker-alt info-icon"></i><div><span class="info-label">Location</span><span class="info-value">Kumbakonam, Tamil Nadu</span></div></div>
+            <div class="info-item"><i class="fas fa-code info-icon"></i><div><span class="info-label">Focus</span><span class="info-value">Full Stack Development</span></div></div>
+            <div class="info-item"><i class="fas fa-check-circle info-icon"></i><div><span class="info-label">Status</span><span class="info-value available">Available for Work</span></div></div>
+          </div>
+          <a href="#" class="btn btn-primary download-btn" id="downloadCvBtn"><i class="fas fa-download"></i> Download CV</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I Know</span>
+        <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+        <p class="section-subtitle">Technologies I work with</p>
+      </div>
+      <div class="skills-category-tabs">
+        <button class="skill-tab active" data-tab="frontend" id="tabFrontend">Frontend</button>
+        <button class="skill-tab" data-tab="backend" id="tabBackend">Backend</button>
+        <button class="skill-tab" data-tab="tools" id="tabTools">Tools &amp; More</button>
+      </div>
+      <div class="skills-tab-content active" id="tabFrontendContent">
+        <div class="skills-grid">
+          <div class="skill-card" id="skillHtml"><div class="skill-icon html"><i class="fab fa-html5"></i></div><span class="skill-name">HTML5</span><div class="skill-bar-wrap"><div class="skill-bar" style="--w:90%"></div></div><span class="skill-percent">90%</span></div>
+          <div class="skill-card" id="skillCss"><div class="skill-icon css"><i class="fab fa-css3-alt"></i></div><span class="skill-name">CSS3</span><div class="skill-bar-wrap"><div class="skill-bar" style="--w:85%"></div></div><span class="skill-percent">85%</span></div>
+          <div class="skill-card" id="skillJs"><div class="skill-icon js"><i class="fab fa-js"></i></div><span class="skill-name">JavaScript</span><div class="skill-bar-wrap"><div class="skill-bar" style="--w:78%"></div></div><span class="skill-percent">78%</span></div>
+          <div class="skill-card" id="skillReact"><div class="skill-icon react"><i class="fab fa-react"></i></div><span class="skill-name">React.js</span><div class="skill-bar-wrap"><div class="skill-bar" style="--w:72%"></div></div><span class="skill-percent">72%</span></div>
+          <div class="skill-card" id="skillBootstrap"><div class="skill-icon bootstrap"><i class="fab fa-bootstrap"></i></div><span class="skill-name">Bootstrap</span><div class="skill-bar-wrap"><div class="skill-bar" style="--w:80%"></div></div><span class="skill-percent">80%</span></div>
+          <div class="skill-card" id="skillResponsive"><div class="skill-icon responsive"><i class="fas fa-mobile-alt"></i></div><span class="skill-name">Responsive Design</span><div class="skill-bar-wrap"><div class="skill-bar" style="--w:85%"></div></div><span class="skill-percent">85%</span></div>
+        </div>
+      </div>
+      <div class="skills-tab-content" id="tabBackendContent">
+        <div class="skills-grid">
+          <div class="skill-card" id="skillPython"><div class="skill-icon python"><i class="fab fa-python"></i></div><span class="skill-name">Python</span><div class="skill-bar-wrap"><div class="skill-bar" style="--w:80%"></div></div><span class="skill-percent">80%</span></div>
+          <div class="skill-card" id="skillNode"><div class="skill-icon node"><i class="fab fa-node-js"></i></div><span class="skill-name">Node.js</span><div class="skill-bar-wrap"><div class="skill-bar" style="--w:70%"></div></div><span class="skill-percent">70%</span></div>
+          <div class="skill-card" id="skillPhp"><div class="skill-icon php"><i class="fab fa-php"></i></div><span class="skill-name">PHP</span><div class="skill-bar-wrap"><div class="skill-bar" style="--w:65%"></div></div><span class="skill-percent">65%</span></div>
+          <div class="skill-card" id="skillMysql"><div class="skill-icon mysql"><i class="fas fa-database"></i></div><span class="skill-name">MySQL</span><div class="skill-bar-wrap"><div class="skill-bar" style="--w:75%"></div></div><span class="skill-percent">75%</span></div>
+          <div class="skill-card" id="skillMongo"><div class="skill-icon mongo"><i class="fas fa-leaf"></i></div><span class="skill-name">MongoDB</span><div class="skill-bar-wrap"><div class="skill-bar" style="--w:68%"></div></div><span class="skill-percent">68%</span></div>
+          <div class="skill-card" id="skillApi"><div class="skill-icon api"><i class="fas fa-plug"></i></div><span class="skill-name">REST APIs</span><div class="skill-bar-wrap"><div class="skill-bar" style="--w:72%"></div></div><span class="skill-percent">72%</span></div>
+        </div>
+      </div>
+      <div class="skills-tab-content" id="tabToolsContent">
+        <div class="skills-grid">
+          <div class="skill-card" id="skillGit"><div class="skill-icon git"><i class="fab fa-git-alt"></i></div><span class="skill-name">Git &amp; GitHub</span><div class="skill-bar-wrap"><div class="skill-bar" style="--w:80%"></div></div><span class="skill-percent">80%</span></div>
+          <div class="skill-card" id="skillVscode"><div class="skill-icon vscode"><i class="fas fa-code"></i></div><span class="skill-name">VS Code</span><div class="skill-bar-wrap"><div class="skill-bar" style="--w:90%"></div></div><span class="skill-percent">90%</span></div>
+          <div class="skill-card" id="skillLinux"><div class="skill-icon linux"><i class="fab fa-linux"></i></div><span class="skill-name">Linux</span><div class="skill-bar-wrap"><div class="skill-bar" style="--w:70%"></div></div><span class="skill-percent">70%</span></div>
+          <div class="skill-card" id="skillFigma"><div class="skill-icon figma"><i class="fab fa-figma"></i></div><span class="skill-name">Figma (UI/UX)</span><div class="skill-bar-wrap"><div class="skill-bar" style="--w:65%"></div></div><span class="skill-percent">65%</span></div>
+          <div class="skill-card" id="skillC"><div class="skill-icon c"><i class="fas fa-terminal"></i></div><span class="skill-name">C / C++</span><div class="skill-bar-wrap"><div class="skill-bar" style="--w:75%"></div></div><span class="skill-percent">75%</span></div>
+          <div class="skill-card" id="skillJava"><div class="skill-icon java"><i class="fab fa-java"></i></div><span class="skill-name">Java</span><div class="skill-bar-wrap"><div class="skill-bar" style="--w:70%"></div></div><span class="skill-percent">70%</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section education" id="education">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Academic Journey</span>
+        <h2 class="section-title">My <span class="gradient-text">Education</span></h2>
+        <p class="section-subtitle">Where I learned and grew</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item" id="eduCollege">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header"><div class="timeline-icon"><i class="fas fa-university"></i></div><div class="timeline-meta"><span class="timeline-year">2022 - 2025</span><span class="timeline-status current">Current</span></div></div>
+            <h3 class="timeline-degree">BSc Computer Science</h3>
+            <p class="timeline-institution"><i class="fas fa-map-marker-alt"></i>Government Arts College (Autonomous), Kumbakonam</p>
+            <p class="timeline-desc">Pursuing a comprehensive degree covering Data Structures, Algorithms, Database Systems, Operating Systems, Software Engineering, Web Technologies, and more. Actively engaged in tech clubs and coding competitions.</p>
+            <div class="timeline-tags"><span class="tag">Data Structures</span><span class="tag">DBMS</span><span class="tag">Web Tech</span><span class="tag">Algorithms</span><span class="tag">OS</span></div>
+          </div>
+        </div>
+        <div class="timeline-item" id="eduSchool">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header"><div class="timeline-icon school"><i class="fas fa-school"></i></div><div class="timeline-meta"><span class="timeline-year">2021 - 2022</span><span class="timeline-status completed">Completed</span></div></div>
+            <h3 class="timeline-degree">Higher Secondary (12th Grade)</h3>
+            <p class="timeline-institution"><i class="fas fa-map-marker-alt"></i> Tamil Nadu State Board, Tamil Nadu</p>
+            <p class="timeline-desc">Completed Higher Secondary education with a focus on Computer Science, Mathematics, and Physics. Built a strong academic foundation leading to a passion for Computer Science.</p>
+            <div class="timeline-tags"><span class="tag">Computer Science</span><span class="tag">Mathematics</span><span class="tag">Physics</span></div>
+          </div>
+        </div>
+        <div class="timeline-item" id="eduFullstack">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header"><div class="timeline-icon training"><i class="fas fa-laptop-code"></i></div><div class="timeline-meta"><span class="timeline-year">2024 - Present</span><span class="timeline-status learning">Learning</span></div></div>
+            <h3 class="timeline-degree">Full Stack Web Development</h3>
+            <p class="timeline-institution"><i class="fas fa-map-marker-alt"></i> Self-learning &amp; Online Platforms</p>
+            <p class="timeline-desc">Currently mastering Full Stack Development covering HTML, CSS, JavaScript, React.js, Node.js, MongoDB, MySQL, REST APIs, and modern deployment practices. Building real-world projects to strengthen skills.</p>
+            <div class="timeline-tags"><span class="tag">React.js</span><span class="tag">Node.js</span><span class="tag">MongoDB</span><span class="tag">MySQL</span><span class="tag">REST API</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">My Work</span>
+        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+        <p class="section-subtitle">Things I built with passion</p>
+      </div>
+      <div class="projects-coming-soon" id="projectsPlaceholder">
+        <div class="coming-soon-icon"><i class="fas fa-rocket"></i></div>
+        <h3 class="coming-soon-title">Projects Coming Soon!</h3>
+        <p class="coming-soon-desc">I'm currently working on exciting projects. Check back soon to see what I've built!</p>
+        <div class="coming-soon-tags">
+          <span class="tech-badge">React.js</span>
+          <span class="tech-badge">Node.js</span>
+          <span class="tech-badge">Python</span>
+          <span class="tech-badge">MySQL</span>
+          <span class="tech-badge">Full Stack</span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section certs" id="certifications">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Credentials</span>
+        <h2 class="section-title">Certifications &amp; <span class="gradient-text">Achievements</span></h2>
+        <p class="section-subtitle">Recognition of my learning journey</p>
+      </div>
+      <div class="certs-grid">
+        <div class="cert-card" id="certPython"><div class="cert-icon"><i class="fab fa-python"></i></div><div class="cert-body"><h4>Python for Everybody</h4><p>Coursera / University of Michigan</p><span class="cert-year">2024</span></div></div>
+        <div class="cert-card" id="certReact"><div class="cert-icon react-icon"><i class="fab fa-react"></i></div><div class="cert-body"><h4>React - The Complete Guide</h4><p>Udemy</p><span class="cert-year">2024</span></div></div>
+        <div class="cert-card" id="certWeb"><div class="cert-icon web-icon"><i class="fas fa-globe"></i></div><div class="cert-body"><h4>Full Stack Web Development</h4><p>NPTEL / Online Platform</p><span class="cert-year">2024</span></div></div>
+        <div class="cert-card" id="certSql"><div class="cert-icon sql-icon"><i class="fas fa-database"></i></div><div class="cert-body"><h4>SQL &amp; Database Design</h4><p>HackerRank</p><span class="cert-year">2023</span></div></div>
+      </div>
+    </div>
+  </section>
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Contact <span class="gradient-text">Me</span></h2>
+        <p class="section-subtitle">Let us build something amazing together</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3 class="contact-heading">Let us Talk! &#128640;</h3>
+          <p class="contact-desc">I am always open to discussing new projects, creative ideas, internship opportunities, or simply having a tech conversation. Feel free to reach out!</p>
+          <div class="contact-items">
+            <div class="contact-item" id="contactEmail"><div class="contact-item-icon email-icon"><i class="fas fa-envelope"></i></div><div class="contact-item-text"><span class="contact-item-label">Email</span><span class="contact-item-value">vino2006vinothini@gmail.com </span></div></div>
+            <div class="contact-item" id="contactLocation"><div class="contact-item-icon loc-icon"><i class="fas fa-map-marker-alt"></i></div><div class="contact-item-text"><span class="contact-item-label">Location</span><span class="contact-item-value">Kumbakonam, Tamil Nadu, India</span></div></div>
+            <div class="contact-item" id="contactCollege"><div class="contact-item-icon college-icon"><i class="fas fa-university"></i></div><div class="contact-item-text"><span class="contact-item-label">College</span><span class="contact-item-value">Govt. Arts College, Kumbakonam</span></div></div>
+          </div>
+          <div class="contact-socials">
+            <a href="#" class="contact-social-btn" id="githubBtn"><i class="fab fa-github"></i> GitHub</a>
+            <a href="#" class="contact-social-btn linkedin" id="linkedinBtn"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
+          </div>
+        </div>
+        <div class="contact-form-wrap">
+          <form class="contact-form" id="contactForm" onsubmit="handleFormSubmit(event)">
+            <div class="form-group"><label for="formName">Your Name</label><input type="text" id="formName" placeholder="Enter your name" required /></div>
+            <div class="form-group"><label for="formEmail">Your Email</label><input type="email" id="formEmail" placeholder="Enter your email" required /></div>
+            <div class="form-group"><label for="formSubject">Subject</label><input type="text" id="formSubject" placeholder="What is this about?" required /></div>
+            <div class="form-group"><label for="formMessage">Message</label><textarea id="formMessage" placeholder="Write your message here..." rows="5" required></textarea></div>
+            <button type="submit" class="btn btn-primary form-submit-btn" id="formSubmitBtn"><i class="fas fa-paper-plane"></i> Send Message</button>
+            <div class="form-success" id="formSuccess"><i class="fas fa-check-circle"></i> Message sent! I will get back to you soon.</div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section faq" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Quick Answers</span>
+        <h2 class="section-title">Frequently Asked <span class="gradient-text">Questions</span></h2>
+        <p class="section-subtitle">Learn more about Vinothini and her work</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Who is Vinothini?</summary>
+          <p>Vinothini is a Full Stack Developer and BSc Computer Science student at Government Arts College (Autonomous), Kumbakonam.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What technologies does Vinothini work with?</summary>
+          <p>She works with HTML5, CSS3, JavaScript, React.js, Bootstrap, Python, Node.js, PHP, MySQL, MongoDB, REST APIs, Git, and GitHub.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Where is Vinothini located?</summary>
+          <p>Vinothini is based in Kumbakonam, Tamil Nadu, India, and is available for work and internship opportunities.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+  </main>
+  <footer class="footer">
+    <div class="footer-glow"></div>
+    <div class="container">
+      <div class="footer-top">
+        <a href="#home" class="footer-logo"><span class="logo-bracket">&lt;</span>Vino<span class="logo-slash">/</span><span class="logo-bracket">&gt;</span></a>
+        <p class="footer-tagline">Building the web, one line at a time &#128156;</p>
+        <div class="footer-socials">
+          <a href="#" class="footer-social" id="footerGithub"><i class="fab fa-github"></i></a>
+          <a href="#" class="footer-social" id="footerLinkedin"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="footer-social" id="footerTwitter"><i class="fab fa-twitter"></i></a>
+          <a href="mailto:vino2006vinothini@gmail.com
+          " class="footer-social" id="footerEmail"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 <strong>Vinothini</strong> | Daughter of <strong>Soundarrajan</strong> | BSc CS, Kumbakonam Govt. Arts College</p>
+        <p class="footer-made">Made with &#10084;&#65039; &amp; lots of &#9749;</p>
+      </div>
+    </div>
+  </footer>
+  <button class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></button>
+  <script src="script.js"></script>
+</body>
+</html>
