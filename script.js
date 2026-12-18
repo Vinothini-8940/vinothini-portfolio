@@ -1,4 +1,4 @@
-﻿// ============================
+// ============================
 // VINOTHINI PORTFOLIO - JS
 // ============================
 
@@ -38,13 +38,15 @@ document.getElementById('backToTop').addEventListener('click', () => {
 const hamburger = document.getElementById('hamburger');
 const navLinks = document.getElementById('navLinks');
 hamburger.addEventListener('click', () => {
-  navLinks.classList.toggle('open');
-  hamburger.classList.toggle('active');
+  const isExpanded = navLinks.classList.toggle('open');
+  hamburger.classList.toggle('active', isExpanded);
+  hamburger.setAttribute('aria-expanded', String(isExpanded));
 });
 navLinks.querySelectorAll('a').forEach(link => {
   link.addEventListener('click', () => {
     navLinks.classList.remove('open');
     hamburger.classList.remove('active');
+    hamburger.setAttribute('aria-expanded', 'false');
   });
 });
 
@@ -68,7 +70,6 @@ const roles = [
   'Full Stack Developer',
   'Frontend Developer',
   'Backend Developer',
-  'React.js Developer',
   'Python Programmer',
   'UI/UX Enthusiast',
   'Problem Solver'
@@ -181,4 +182,4 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 });
 
 // INIT
-createParticles();
+if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) createParticles();
