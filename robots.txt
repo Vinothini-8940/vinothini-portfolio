@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vinothini-8940.github.io/vinothini-portfolio/sitemap.xml
